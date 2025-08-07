@@ -1,0 +1,24 @@
+# Comentario: Esto es un ejemplo básico de YAML
+
+nombre: David
+edad: 25
+activo: true
+
+direccion:
+  calle: "Av. Principal 123"
+  ciudad: "Ciudad de México"
+  codigo_postal: 12345
+
+telefonos:
+  - "555-1234"
+  - "555-5678"
+
+habilidades:
+  programacion:
+    - Bash
+    - Python
+    - JavaScript
+  devops:
+    - Docker
+    - Kubernetes
+    - Ansible
